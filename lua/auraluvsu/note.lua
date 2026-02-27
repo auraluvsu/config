@@ -2,7 +2,7 @@ local M = {}
 
 local win_id = nil
 local buf_id = nil
-local filepath = "C:/Users/ntrea/AppData/Local/nvim/lua/notes/notes.md" -- You can change this!
+local filepath = "~/priv/notes.md" -- You can change this!
 
 -- Function to toggle the notes window
 function M.toggle_note()

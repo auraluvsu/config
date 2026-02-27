@@ -1,8 +1,8 @@
 require("catppuccin").setup({
-    flavour = "mocha", -- latte, frappe, macchiato, mocha
+    flavour = "macchiato", -- latte, frappe, macchiato, mocha
     background = {
         light = "latte",
-        dark = "mocha",
+        dark = "macchiato",
     },
     transparent_background = true,
     term_colors = true,
@@ -27,7 +27,7 @@ require("catppuccin").setup({
         return {
             LineNr = { fg = colors.overlay1 },
             CursorLineNr = { fg = colors.lavender, style = { "bold" } },
-            Visual = { bg = colors.surface2 },
+            Visual = { fg = "#daa520", bg = "NONE" },
             MatchParen = { fg = colors.peach, style = { "bold" } },
             DiagnosticUnderlineError = { undercurl = true, sp = colors.red },
             DiagnosticUnderlineWarn = { undercurl = true, sp = colors.yellow },
