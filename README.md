@@ -6,3 +6,4 @@
 - Lazy.nvim, my package manager although i may move over to neovims default package manager in the new year (lazy.lua)
 - Lsp settings and configurations (lsp.lua)
 - My personal notes program. I couldn't find anything that quite did the job i wanted so i built my own and i love it (note.lua)
+- All of my remaps and shortcuts. I got my leader key from ThePrimeagen (remap.lua)
